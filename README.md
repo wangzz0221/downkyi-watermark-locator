@@ -19,9 +19,11 @@
 3. 获取 `宽/高/X/Y` 后，填入 DownKyi 去水印参数。
 
 ## 效果截图
-![DownKyi 去水印界面](./GUI.png)
-哔哩下载姬应用
-![DownKyi 去水印界面](./哔哩下载姬-去水印界面.png)
+![DownKyi 去水印界面](./assets/GUI.png)
+
+**哔哩下载姬应用**
+
+![DownKyi 去水印界面](./assets/downkyi-ui.png)
 
 ## 功能特性
 
